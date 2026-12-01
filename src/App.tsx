@@ -87,7 +87,7 @@ const copy = {
       description: '赛程在线完成。每一步都围绕公开仓库展开，让开发过程和最终质量都可追踪。',
       items: [
         ['01', '报名申报', '报名开放后', '提交参赛信息、公开仓库和项目说明。'],
-        ['02', '资格审核', '滚动审核', '以通过审核前最后一次有效提交或修改的时间为准，未通过的项目可修改。审核通过后方可领取价值 300 元的 MoonBit365 Token。'],
+        ['02', '资格审核', '滚动审核', '以通过审核前最后一次有效提交或修改的时间为准，未通过的项目可修改。初审通过后的第二天发放价值 300 元的 MoonBit365 Token。'],
         ['03', '集中开发', '本期赛季内', '公开持续提交，保留 Issues、PR 与更新记录。'],
         ['04', '项目验收', '以赛事官方通知为准', '提交代码、README、测试与可复现的演示说明。'],
         [
@@ -116,7 +116,7 @@ const copy = {
           [
             '03',
             '统一评选与奖励',
-            '两类项目按季度统一评选。资格审核通过后方可领取价值 300 元的 MoonBit365 Token 作为启动支持，完成支持在开发完成并通过本期验收审核后发放；季度、半年度和年度奖金分别评定，可叠加获得。',
+            '两类项目按季度统一评选。初审通过后的第二天发放价值 300 元的 MoonBit365 Token 作为启动支持，完成支持在开发完成并通过本期验收审核后发放；季度、半年度和年度奖金分别评定，可叠加获得。',
           ],
         ],
         note: '赛季度从 8 月起计算：第一赛季度 8—10 月，第二赛季度 11 月—次年 1 月，第三赛季度 2—4 月，第四赛季度 5—7 月。具体评选时间、形式及结果发布安排，以赛事官方通知为准。',
@@ -126,7 +126,7 @@ const copy = {
       eyebrow: '十二月参赛须知',
       title: '报名更清楚，组队更简单。',
       items: [
-        ['01', '沿用原有报名表', '提交报名表后等待资格审核。审核通过后方可领取价值 300 元的 MoonBit365 Token。'],
+        ['01', '沿用原有报名表', '提交报名表后等待资格审核。初审通过后的第二天发放价值 300 元的 MoonBit365 Token。'],
         ['02', '每队不超过 3 人', '由队长统一确认队伍人数和其他队员的 GitHub ID。2 人队奖金每人 1/2，3 人队每人 1/3。'],
         ['03', '已有项目也欢迎', '可以维护非本人创建的旧有项目，包括 MoonBit 官方项目；需保留可追溯的实质贡献记录。'],
       ],
@@ -168,7 +168,7 @@ const copy = {
       ],
       monthlyLabel: '月度项目支持',
       monthlyItems: [
-        ['价值 300 元的 Token', '启动支持', '资格审核通过后方可领取 MoonBit365 Token'],
+        ['价值 300 元的 Token', '启动支持', '初审通过后的第二天发放 MoonBit365 Token'],
         ['500 元', '完成支持', '开发完成并通过本期验收审核后发放完成支持'],
       ],
       referralLabel: '推荐奖励',
@@ -220,7 +220,7 @@ const copy = {
       badge: '参赛必读',
       listTitle: '重要信息清单',
       items: [
-        '本期为十二月赛，报名与验收截止时间以赛事官方通知为准。资格审核通过后方可领取价值 300 元的 MoonBit365 Token。',
+        '本期为十二月赛，报名与验收截止时间以赛事官方通知为准。初审通过后的第二天发放价值 300 元的 MoonBit365 Token。',
         '开发过程需在公开仓库持续提交，并保留 commits、Issues、PR 与更新记录。',
         '验收项目需以 MoonBit 为主要实现语言，并提供清晰 README、可运行示例与必要测试。',
         '原创、移植或已有项目均可参与；已有项目须包含本期实质新增工作，移植项目须说明来源与许可证。',
@@ -362,7 +362,7 @@ const copy = {
       description: 'The hackathon runs online. Every step centers on a public repository so both progress and quality stay traceable.',
       items: [
         ['01', 'Register', 'When registration opens', 'Submit your details, a public repository, and a project summary.'],
-        ['02', 'Eligibility review', 'Rolling review', 'The registration time is the time of the last valid submission or edit before approval. Projects that do not pass review may be revised. You can claim MoonBit365 tokens worth RMB 300 only after your application is approved.'],
+        ['02', 'Eligibility review', 'Rolling review', 'The registration time is the time of the last valid submission or edit before approval. Projects that do not pass review may be revised. MoonBit365 tokens worth RMB 300 are issued the day after your application passes initial review.'],
         ['03', 'Build in public', 'During this round', 'Keep commits, Issues, PRs, and updates visible.'],
         ['04', 'Acceptance', 'See official event notices', 'Submit code, README, tests, and a reproducible demo.'],
         [
@@ -391,7 +391,7 @@ const copy = {
           [
             '03',
             'Review and rewards',
-            'Both routes are reviewed together each quarter. Participants can claim MoonBit365 tokens worth RMB 300 for kickoff support only after their applications are approved; completion support is issued after the project is completed and passes this round’s acceptance review. Quarterly, half-year, and annual prizes are assessed separately and can be combined.',
+            'Both routes are reviewed together each quarter. MoonBit365 tokens worth RMB 300 are issued as kickoff support the day after an application passes initial review; completion support is issued after the project is completed and passes this round’s acceptance review. Quarterly, half-year, and annual prizes are assessed separately and can be combined.',
           ],
         ],
         note: 'Competition quarters begin in August: Q1 is August–October; Q2 is November–January of the following year; Q3 is February–April; Q4 is May–July. Exact review dates, formats, and result announcements follow official event notices.',
@@ -401,7 +401,7 @@ const copy = {
       eyebrow: 'DECEMBER ENTRY GUIDE',
       title: 'Clear applications. Simple team rules.',
       items: [
-        ['01', 'Use the existing registration form', 'Submit the form and wait for eligibility review. You can claim MoonBit365 tokens worth RMB 300 only after your application is approved.'],
+        ['01', 'Use the existing registration form', 'Submit the form and wait for eligibility review. MoonBit365 tokens worth RMB 300 are issued the day after your application passes initial review.'],
         ['02', 'Up to 3 people per team', 'The captain confirms team size and all other members’ GitHub IDs. Prizes are split equally: 1/2 each for two people, 1/3 each for three.'],
         ['03', 'Existing projects welcome', 'You may maintain projects created by others, including official MoonBit projects. Keep a traceable record of substantial contributions.'],
       ],
@@ -443,7 +443,7 @@ const copy = {
       ],
       monthlyLabel: 'Monthly project support',
       monthlyItems: [
-        ['Tokens worth RMB 300', 'Kickoff support', 'Claim MoonBit365 tokens only after your application is approved'],
+        ['Tokens worth RMB 300', 'Kickoff support', 'MoonBit365 tokens are issued the day after your application passes initial review'],
         ['RMB 500', 'Completion support', 'Issued after development is completed and the project passes this round’s acceptance review'],
       ],
       referralLabel: 'Referral reward',
@@ -496,7 +496,7 @@ const copy = {
       badge: 'MUST READ',
       listTitle: 'Important information',
       items: [
-        'This is the December season; registration and submission deadlines follow official event notices. You can claim MoonBit365 tokens worth RMB 300 only after your application is approved.',
+        'This is the December season; registration and submission deadlines follow official event notices. MoonBit365 tokens worth RMB 300 are issued the day after your application passes initial review.',
         'Build in public with continuous commits, and retain Issues, pull requests, and update records.',
         'MoonBit must be the primary implementation language. Include a clear README, runnable examples, and essential tests.',
         'Original, ported, and existing projects are welcome. Existing projects need substantial new work; ports must disclose their source and license.',
@@ -729,16 +729,16 @@ export default function Home() {
             <div className="hero-token-claim">
               <a className="button primary" id="moonbit365-token-claim" href={tokenClaimUrl}>{tokenClaimLabel}</a>
               <p>{locale === 'zh'
-                ? <>资格审核通过后，<strong className="token-claim-account">使用飞书报名时填写的 GitHub 账号注册 MoonBit365</strong>，即可领取价值 300 元的 Token。</>
-                : <>Once your application is approved, <strong className="token-claim-account">sign up for MoonBit365 with the GitHub account from your Feishu registration</strong> to claim tokens worth RMB 300.</>}</p>
+                ? <>价值 300 元的 Token 将在初审通过后的第二天发放。请<strong className="token-claim-account">使用飞书报名时填写的 GitHub 账号注册 MoonBit365</strong>。</>
+                : <>Tokens worth RMB 300 are issued the day after your application passes initial review. Please <strong className="token-claim-account">sign up for MoonBit365 with the GitHub account from your Feishu registration</strong>.</>}</p>
               <p>{locale === 'zh'
                 ? '领取前请阅读赛事 Token 条款。使用赛事额度时，MoonBit365 会保留相关使用记录，以核查额度是否按赛事规则使用。'
                 : 'Please read the event token terms before claiming tokens. When you use event credits, MoonBit365 keeps relevant usage records to check compliance with the event rules.'}</p>
               <details className="token-usage-guide">
                 <summary className="button secondary">{locale === 'zh' ? '查看额度使用方法' : 'How to use event credits'}</summary>
                 <p>{locale === 'zh'
-                  ? <>报名审核通过后，在「设置 → 引擎 → API 端点」中选择 <strong>MoonBit 365</strong>，即可使用赛事额度。</>
-                  : <>Once your application is approved, choose <strong>MoonBit 365</strong> under Settings → Engine → API endpoint to use your event credits.</>}</p>
+                  ? <>赛事额度发放后，在「设置 → 引擎 → API 端点」中选择 <strong>MoonBit 365</strong>，即可使用赛事额度。</>
+                  : <>Once your credits are issued, choose <strong>MoonBit 365</strong> under Settings → Engine → API endpoint to use your event credits.</>}</p>
                 <a href={withBasePath('/moonbit365-api-settings.webp')} target="_blank" rel="noreferrer">
                   <img src={withBasePath('/moonbit365-api-settings.webp')} width="1600" height="1173" loading="lazy" alt={locale === 'zh' ? '设置截图：在 API 端点下拉菜单中选择 MoonBit 365（点击查看大图）' : 'Settings screenshot: select MoonBit 365 in the API endpoint menu (open full size)'} />
                 </a>
@@ -1226,8 +1226,8 @@ export default function Home() {
                 ? '请勿将赛事额度用于无关项目、日常工作或商业交付，也不得出售、转让或共享赛事额度，不得通过多个账号重复领取或规避使用限制。如发现滥用，赛事主办方有权暂停或终止相应赛事使用权限。'
                 : 'Do not use event credits for unrelated projects, routine work, or commercial delivery. Do not sell, transfer, or share credits, claim them repeatedly through multiple accounts, or bypass usage limits. The organizer may suspend or revoke event access for misuse.'}</p>
               <p>{locale === 'zh'
-                ? '资格审核通过后，请使用报名时填写的 GitHub 账号领取赛事额度。若对某项用途是否符合规则有疑问，或对权限处理结果有异议，可通过赛事官方交流渠道联系主办方，并提供报名账号、参赛项目名称及相关情况。'
-                : 'Once your application is approved, claim event credits using the GitHub account listed on your registration. If you are unsure whether a use is permitted or want to dispute an access decision, contact the organizer through the official event channels with your registration account, project name, and relevant details.'}</p>
+                ? '赛事额度将在初审通过后的第二天发放。请使用报名时填写的 GitHub 账号领取。若对某项用途是否符合规则有疑问，或对权限处理结果有异议，可通过赛事官方交流渠道联系主办方，并提供报名账号、参赛项目名称及相关情况。'
+                : 'Event credits are issued the day after your application passes initial review. Use the GitHub account listed on your registration to claim them. If you are unsure whether a use is permitted or want to dispute an access decision, contact the organizer through the official event channels with your registration account, project name, and relevant details.'}</p>
               <h3 id="moonbit365-privacy" tabIndex={-1}>{locale === 'zh' ? '隐私与使用记录' : 'Privacy and usage records'}</h3>
               <h4>{locale === 'zh' ? '赛事额度的使用记录' : 'Event credit usage records'}</h4>
               <p>{locale === 'zh'
