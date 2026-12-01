@@ -734,6 +734,15 @@ export default function Home() {
               <p>{locale === 'zh'
                 ? '领取前请阅读赛事 Token 条款。使用赛事额度时，MoonBit365 会保留相关使用记录，以核查额度是否按赛事规则使用。'
                 : 'Please read the event token terms before claiming tokens. When you use event credits, MoonBit365 keeps relevant usage records to check compliance with the event rules.'}</p>
+              <details className="token-usage-guide">
+                <summary className="button secondary">{locale === 'zh' ? '查看额度使用方法' : 'How to use event credits'}</summary>
+                <p>{locale === 'zh'
+                  ? <>报名审核通过后，在「设置 → 引擎 → API 端点」中选择 <strong>MoonBit 365</strong>，即可使用赛事额度。</>
+                  : <>Once your application is approved, choose <strong>MoonBit 365</strong> under Settings → Engine → API endpoint to use your event credits.</>}</p>
+                <a href={withBasePath('/moonbit365-api-settings.webp')} target="_blank" rel="noreferrer">
+                  <img src={withBasePath('/moonbit365-api-settings.webp')} width="1600" height="1173" loading="lazy" alt={locale === 'zh' ? '设置截图：在 API 端点下拉菜单中选择 MoonBit 365（点击查看大图）' : 'Settings screenshot: select MoonBit 365 in the API endpoint menu (open full size)'} />
+                </a>
+              </details>
               <div className="hero-token-policy-links">
                 <a href="#moonbit365-usage" onClick={openTokenTerms}>{locale === 'zh' ? '查看赛事 Token 条款' : 'Read the event token terms'}</a>
               </div>

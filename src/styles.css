@@ -1486,6 +1486,28 @@ section {
   white-space: normal;
 }
 
+.token-usage-guide {
+  margin-top: 12px;
+}
+
+.token-usage-guide summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+.token-usage-guide summary::-webkit-details-marker {
+  display: none;
+}
+
+.token-usage-guide img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
 .hero-token-policy-links {
   display: flex;
   flex-wrap: wrap;
