@@ -729,8 +729,8 @@ export default function Home() {
             <div className="hero-token-claim">
               <a className="button primary" id="moonbit365-token-claim" href={tokenClaimUrl}>{tokenClaimLabel}</a>
               <p>{locale === 'zh'
-                ? '资格审核通过后，使用飞书报名时填写的 GitHub 账号注册 MoonBit365，即可领取价值 300 元的 Token。'
-                : 'Once your application is approved, sign up for MoonBit365 with the GitHub account from your Feishu registration to claim tokens worth RMB 300.'}</p>
+                ? <>资格审核通过后，<strong className="token-claim-account">使用飞书报名时填写的 GitHub 账号注册 MoonBit365</strong>，即可领取价值 300 元的 Token。</>
+                : <>Once your application is approved, <strong className="token-claim-account">sign up for MoonBit365 with the GitHub account from your Feishu registration</strong> to claim tokens worth RMB 300.</>}</p>
               <p>{locale === 'zh'
                 ? '领取前请阅读赛事 Token 条款。使用赛事额度时，MoonBit365 会保留相关使用记录，以核查额度是否按赛事规则使用。'
                 : 'Please read the event token terms before claiming tokens. When you use event credits, MoonBit365 keeps relevant usage records to check compliance with the event rules.'}</p>

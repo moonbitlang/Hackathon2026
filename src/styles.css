@@ -1526,6 +1526,14 @@ section {
   margin-top: 0;
 }
 
+.token-claim-account {
+  color: #a51c30;
+}
+
+.challenge-site[data-theme='dark'] .token-claim-account {
+  color: #ff9ea9;
+}
+
 .hero-token-claim p {
   margin: 8px 0 0;
   font-size: 14px;
