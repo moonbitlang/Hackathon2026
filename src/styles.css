@@ -1435,7 +1435,7 @@ section {
 
 .hero-monthly-support {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(220px, 30%);
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 34%);
   align-items: start;
   gap: 20px 26px;
 }
@@ -1490,7 +1490,10 @@ section {
   margin-top: 12px;
 }
 
-.token-usage-guide summary {
+.hero-token-claim .token-usage-guide summary {
+  width: fit-content;
+  min-height: 36px;
+  padding: 4px 12px;
   cursor: pointer;
   list-style: none;
 }
@@ -1548,11 +1551,19 @@ section {
   margin-top: 0;
 }
 
-.token-claim-account {
+.hero-token-claim p strong {
+  display: inline;
+  margin: 0;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.hero-token-claim p .token-claim-account {
   color: #a51c30;
 }
 
-.challenge-site[data-theme='dark'] .token-claim-account {
+.challenge-site[data-theme='dark'] .hero-token-claim .token-claim-account {
   color: #ff9ea9;
 }
 
