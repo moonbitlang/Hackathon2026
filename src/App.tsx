@@ -1236,13 +1236,6 @@ export default function Home() {
               <p>{locale === 'zh'
                 ? '如果你在任务中粘贴代码片段或提交文件，相关内容可能随该任务一并保留。'
                 : 'If you paste a code snippet or submit a file as part of a task, that content may be retained with the task record.'}</p>
-              <h4>{locale === 'zh' ? '提交前检查授权和敏感信息' : 'Check permissions and sensitive information'}</h4>
-              <p>{locale === 'zh'
-                ? '提交前，请确认你有权向 MoonBit365 提供相关代码。涉及团队或第三方代码时，请先确认授权和许可证要求。请移除个人信息、账号凭据、API 密钥等敏感内容，避免提交受保密义务约束或未经授权的代码。'
-                : 'Before submitting code, make sure you have permission to share it with MoonBit365. Check permissions and license terms for team or third-party code. Remove personal information, credentials, and API keys, and avoid submitting confidential or unauthorized code.'}</p>
-              <p>{locale === 'zh'
-                ? '请只提供完成当前任务所需的代码。测试样例、配置文件、注释和日志也可能含有真实用户数据、访问令牌或内网地址。提交前请删去这些内容，或用虚构数据替换。开源代码也需要遵守其许可证及署名要求。'
-                : 'Provide only the code needed for the task. Test fixtures, configuration files, comments, and logs can contain real user data, access tokens, or internal addresses. Remove these details or replace them with synthetic data before submitting. Follow the applicable license and attribution terms for open-source code.'}</p>
               <h4>{locale === 'zh' ? '对数据使用有疑问时' : 'Questions about data use'}</h4>
               <p>{locale === 'zh'
                 ? '如果你对代码处理范围、保存期限或相关请求有疑问，或希望了解是否有其他参赛方式，请在领取或提交代码前通过赛事官方交流渠道咨询。'
