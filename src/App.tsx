@@ -18,6 +18,12 @@ type Locale = 'zh' | 'en';
 type Theme = 'light' | 'dark';
 
 const charterUrl = 'https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd';
+declare global {
+  interface Window {
+    gtag?: (command: 'event', eventName: string, parameters: { send_to: string }) => void;
+  }
+}
+
 const tokenClaimUrl = "https://seekmoon.moonbitlang.com/cloud";
 const registrationUrl =
   'https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg';
@@ -1115,6 +1121,11 @@ export default function Home() {
               <a
                 className="button button-primary notice-action"
                 href={registrationUrl}
+                onClick={() =>
+                  window.gtag?.('event', 'hackathon_registration_click', {
+                    send_to: 'G-GQF4DFR4J3',
+                  })
+                }
                 target="_blank"
                 rel="noreferrer"
               >
