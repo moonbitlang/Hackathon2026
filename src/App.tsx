@@ -848,12 +848,12 @@ export default function Home() {
           <span>{locale === 'zh' ? '8–10 月季度赛获奖名单' : 'August–October quarterly winners'}</span>
           <ArrowUpRight aria-hidden="true" />
         </a>
-        <a className="quarterly-results-link" href={withBasePath('/payout-information-notice.png')}>
+        <a className="quarterly-results-link" href={withBasePath('/payout-information-notice.png?v=8-projects')}>
           <img
-            src={withBasePath('/payout-information-notice.png')}
+            src={withBasePath('/payout-information-notice.png?v=8-projects')}
             alt=""
             width="1600"
-            height="1140"
+            height="1323"
             loading="lazy"
           />
           <span>{locale === 'zh' ? '赛事奖金发放信息补充通知' : 'Prize payment information notice'}</span>
