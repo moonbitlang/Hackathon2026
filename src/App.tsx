@@ -167,7 +167,7 @@ const copy = {
         [['年度周期', '8 月—次年 7 月']],
       ],
       cycles: [
-        ['月度', '月度项目支持', '300 + 500 元', '启动支持为价值 300 元的 Token，完成支持为 500 元'],
+        ['月度', '月度项目支持', '300 + 500 元', '启动支持为价值 300 元的 Token，完成支持为 500 元现金'],
         ['季度', '季度一等奖', '12,000 元', '季度奖金'],
         ['半年度', '半年度一等奖', '24,000 元', '半年度奖金'],
         ['年度', '年度一等奖', '36,000 元', '年度奖金'],
@@ -175,7 +175,7 @@ const copy = {
       monthlyLabel: '月度项目支持',
       monthlyItems: [
         ['价值 300 元的 Token', '启动支持', '初审通过后的第二天发放 MoonBit365 Token'],
-        ['500 元', '完成支持', '开发完成并通过本期验收审核后发放完成支持'],
+        ['500 元现金', '完成支持', '开发完成并通过本期验收审核后发放完成支持'],
       ],
       referralLabel: '推荐奖励',
       referralValue: '50 元 / 人',
@@ -231,7 +231,7 @@ const copy = {
         '验收项目需以 MoonBit 为主要实现语言，并提供清晰 README、可运行示例与必要测试。',
         '原创、移植或已有项目均可参与；已有项目须包含本期实质新增工作，移植项目须说明来源与许可证。',
         '参赛选手必须加入赛事交流群，并将群昵称改为自己的 GitHub ID，否则将影响奖金发放。',
-        '月度支持为价值 300 元的 Token 启动支持与 500 元完成支持；季度、半年度和年度奖金分别评定，可叠加获得，季度、半年度、年度一等奖各获一次，合计 72,000 元，另有项目支持及推荐奖励。',
+        '月度支持为价值 300 元的 Token 启动支持与 500 元现金完成支持；季度、半年度和年度奖金分别评定，可叠加获得，季度、半年度、年度一等奖各获一次，合计 72,000 元，另有项目支持及推荐奖励。',
       ],
       action: '项目申报',
     },
@@ -442,7 +442,7 @@ const copy = {
         [['Annual cycle', 'Aug–Jul of the following year']],
       ],
       cycles: [
-        ['Monthly', 'Monthly project support', 'RMB 300 + 500', 'Kickoff: tokens worth RMB 300. Completion: RMB 500.'],
+        ['Monthly', 'Monthly project support', 'RMB 300 + 500', 'Kickoff: tokens worth RMB 300. Completion: RMB 500 in cash.'],
         ['Quarterly', 'Quarterly first prize', 'RMB 12,000', 'Quarterly awards'],
         ['Half-year', 'Half-year first prize', 'RMB 24,000', 'Half-year awards'],
         ['Annual', 'Annual first prize', 'RMB 36,000', 'Annual awards'],
@@ -450,7 +450,7 @@ const copy = {
       monthlyLabel: 'Monthly project support',
       monthlyItems: [
         ['Tokens worth RMB 300', 'Kickoff support', 'MoonBit365 tokens are issued the day after your application passes initial review'],
-        ['RMB 500', 'Completion support', 'Issued after development is completed and the project passes this round’s acceptance review'],
+        ['RMB 500 in cash', 'Completion support', 'Issued after development is completed and the project passes this round’s acceptance review'],
       ],
       referralLabel: 'Referral reward',
       referralValue: 'RMB 50 / person',
@@ -507,7 +507,7 @@ const copy = {
         'MoonBit must be the primary implementation language. Include a clear README, runnable examples, and essential tests.',
         'Original, ported, and existing projects are welcome. Existing projects need substantial new work; ports must disclose their source and license.',
         'All participants must join the event group and use their GitHub ID as their group nickname, or prize payment will be affected.',
-        'Monthly support includes tokens worth RMB 300 for kickoff and RMB 500 for completion. Quarterly, half-year, and annual prizes are assessed separately and can be combined. Winning first prize once in each category totals RMB 72,000, plus eligible project support and referral rewards.',
+        'Monthly support includes tokens worth RMB 300 for kickoff and RMB 500 in cash for completion. Quarterly, half-year, and annual prizes are assessed separately and can be combined. Winning first prize once in each category totals RMB 72,000, plus eligible project support and referral rewards.',
       ],
       action: 'Apply now',
     },
@@ -723,7 +723,7 @@ export default function Home() {
               <div className="hero-monthly-heading">
                 <strong>{locale === 'zh' ? '12 月赛赛事规则更新' : 'December round rule updates'}</strong>
                 <span className="hero-monthly-increase">
-                  {locale === 'zh' ? '奖励由 500 元增至 800 元' : 'Rewards increased from ¥500 to ¥800'}
+                  {locale === 'zh' ? '支持总价值由 500 元增至 800 元' : 'Total support value increased from ¥500 to ¥800'}
                 </span>
               </div>
               <ul>
@@ -740,11 +740,14 @@ export default function Home() {
               <p>{locale === 'zh'
                 ? '领取前请阅读赛事 Token 条款。使用赛事额度时，MoonBit365 会保留相关使用记录，以核查额度是否按赛事规则使用。'
                 : 'Please read the event token terms before claiming tokens. When you use event credits, MoonBit365 keeps relevant usage records to check compliance with the event rules.'}</p>
+              <p>{locale === 'zh'
+                ? '额度发放后，请在 MoonBit365 客户端查看和使用赛事 Token 额度。'
+                : 'Once issued, view and use your event token credits in the MoonBit365 desktop app.'}</p>
               <details className="token-usage-guide">
                 <summary className="button secondary">{locale === 'zh' ? '查看额度使用方法' : 'How to use event credits'}</summary>
                 <p>{locale === 'zh'
-                  ? <>赛事额度发放后，在「设置 → 引擎 → API 端点」中选择 <strong>MoonBit 365</strong>，即可使用赛事额度。</>
-                  : <>Once your credits are issued, choose <strong>MoonBit 365</strong> under Settings → Engine → API endpoint to use your event credits.</>}</p>
+                  ? <>在 MoonBit365 客户端的「设置 → 引擎 → API 端点」中选择 <strong>MoonBit 365</strong>，即可使用赛事额度。</>
+                  : <>Once your credits are issued, choose <strong>MoonBit 365</strong> under Settings → Engine → API endpoint in the MoonBit365 desktop app to use your event credits.</>}</p>
                 <a href={withBasePath('/moonbit365-api-settings.webp')} target="_blank" rel="noreferrer">
                   <img src={withBasePath('/moonbit365-api-settings.webp')} width="1600" height="1173" loading="lazy" alt={locale === 'zh' ? '设置截图：在 API 端点下拉菜单中选择 MoonBit 365（点击查看大图）' : 'Settings screenshot: select MoonBit 365 in the API endpoint menu (open full size)'} />
                 </a>
