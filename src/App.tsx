@@ -718,7 +718,7 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="hero-award-highlight hero-monthly-support">
+          <div className="hero-monthly-support">
             <div>
               <div className="hero-monthly-heading">
                 <strong>{locale === 'zh' ? '12 月赛赛事规则更新' : 'December round rule updates'}</strong>
@@ -732,58 +732,86 @@ export default function Home() {
                 ))}
               </ul>
             </div>
-            <div className="hero-token-claim">
-              <a className="button primary" id="moonbit365-token-claim" href={tokenClaimUrl}>{tokenClaimLabel}</a>
-              <p>{locale === 'zh'
-                ? <>价值 300 元的 Token 将在初审通过后的第二天发放。请<strong className="token-claim-account">使用飞书报名时填写的 GitHub 账号注册 MoonBit365</strong>。</>
-                : <>Tokens worth RMB 300 are issued the day after your application passes initial review. Please <strong className="token-claim-account">sign up for MoonBit365 with the GitHub account from your Feishu registration</strong>.</>}</p>
-              <p>{locale === 'zh'
-                ? '领取前请阅读赛事 Token 条款。使用赛事额度时，MoonBit365 会保留相关使用记录，以核查额度是否按赛事规则使用。'
-                : 'Please read the event token terms before claiming tokens. When you use event credits, MoonBit365 keeps relevant usage records to check compliance with the event rules.'}</p>
-              <p>{locale === 'zh'
-                ? '额度发放后，请在 MoonBit365 客户端查看和使用赛事 Token 额度。'
-                : 'Once issued, view and use your event token credits in the MoonBit365 desktop app.'}</p>
-              <details className="token-usage-guide">
-                <summary className="button secondary">{locale === 'zh' ? '查看额度使用方法' : 'How to use event credits'}</summary>
-                <p>{locale === 'zh'
-                  ? <>在 MoonBit365 客户端的「设置 → 引擎 → API 端点」中选择 <strong>MoonBit 365</strong>，即可使用赛事额度。</>
-                  : <>Once your credits are issued, choose <strong>MoonBit 365</strong> under Settings → Engine → API endpoint in the MoonBit365 desktop app to use your event credits.</>}</p>
-                <a href={withBasePath('/moonbit365-api-settings.webp')} target="_blank" rel="noreferrer">
-                  <img src={withBasePath('/moonbit365-api-settings.webp')} width="1600" height="1173" loading="lazy" alt={locale === 'zh' ? '设置截图：在 API 端点下拉菜单中选择 MoonBit 365（点击查看大图）' : 'Settings screenshot: select MoonBit 365 in the API endpoint menu (open full size)'} />
-                </a>
-              </details>
-              <div className="hero-token-policy-links">
-                <a href="#moonbit365-usage" onClick={openTokenTerms}>{locale === 'zh' ? '查看赛事 Token 条款' : 'Read the event token terms'}</a>
+            <div className="hero-cta-row">
+              <div className="hero-cta-copy">
+                <strong>
+                  <CalendarDays aria-hidden="true" />
+                  {t.periodLabel} · {t.period}
+                </strong>
+                <p>{t.description}</p>
               </div>
-            </div>
-          </div>
-          <div className="hero-cta-row">
-            <div className="hero-cta-copy">
-              <strong>
-                <CalendarDays aria-hidden="true" />
-                {t.periodLabel} · {t.period}
-              </strong>
-              <p>{t.description}</p>
-            </div>
-            <div className="hero-cta-actions">
-              <a className="button primary" href="#process">
-                {t.primaryAction}
-                <ArrowUpRight aria-hidden="true" />
-              </a>
-              <div className="charter-action">
-                <a
-                  className="button secondary"
-                  href={charterUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <span>{t.secondaryAction}</span>
+              <div className="hero-cta-actions">
+                <a className="button primary" href="#process">
+                  {t.primaryAction}
                   <ArrowUpRight aria-hidden="true" />
                 </a>
-                <small className="charter-action-note">{t.secondaryActionNote}</small>
+                <div className="charter-action">
+                  <a
+                    className="button secondary"
+                    href={charterUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    <span>{t.secondaryAction}</span>
+                    <ArrowUpRight aria-hidden="true" />
+                  </a>
+                  <small className="charter-action-note">{t.secondaryActionNote}</small>
+                </div>
               </div>
             </div>
           </div>
+          <section className="hero-token-claim" aria-labelledby="moonbit365-token-claim">
+            <div className="token-registration-notice">
+              <h2 id="moonbit365-token-claim">{locale === 'zh'
+                ? '领取奖励前，须先注册并登录 MoonBit365'
+                : 'Register and sign in to MoonBit365 to receive your reward'}</h2>
+              <p>{locale === 'zh'
+                ? <>报名后请尽快使用<strong>飞书报名时填写的 GitHub 账号</strong>注册并登录 MoonBit365。完成注册并登录后，赛事方才能发放奖励。价值 300 元的 Token 在初审通过后的第二天发放。</>
+                : <>As soon as you submit your entry, register and sign in to MoonBit365 with <strong>the GitHub account you provided in the Feishu form</strong>. You must complete both steps before we can issue your reward. Tokens worth RMB 300 are issued the day after you pass initial review.</>}</p>
+              <a className="button primary" href={tokenClaimUrl}>
+                {locale === 'zh' ? '前往 MoonBit365 注册 / 登录' : 'Register or sign in to MoonBit365'}
+                <ArrowUpRight aria-hidden="true" />
+              </a>
+            </div>
+            <div className="token-client-guides">
+              <div>
+                <h3>{locale === 'zh' ? '下载 MoonBit365 客户端' : 'Download the MoonBit365 app'}</h3>
+                <ol>
+                  <li>{locale === 'zh'
+                    ? <>登录网页后，点击左下角的头像或用户名，选择<strong>「下载客户端」</strong>。</>
+                    : <>After signing in on the web, open the account menu in the bottom left and select <strong>Download client</strong>.</>}</li>
+                  <li>{locale === 'zh'
+                    ? <>按设备选择 macOS（Apple Silicon）、Windows（x64）或 Android（APK），下载并安装。</>
+                    : <>Download and install the version for your device: macOS (Apple Silicon), Windows (x64), or Android (APK).</>}</li>
+                </ol>
+                <details className="token-usage-guide">
+                  <summary className="button secondary">{locale === 'zh' ? '查看下载截图' : 'View download screenshots'}</summary>
+                  <div className="token-download-screenshots">
+                    <img src={withBasePath('/moonbit365-download-menu.png')} width="836" height="626" loading="lazy" alt={locale === 'zh' ? '左下角账号菜单中的「下载客户端」入口' : 'Download client in the account menu'} />
+                    <img src={withBasePath('/moonbit365-download-platforms.png')} width="874" height="704" loading="lazy" alt={locale === 'zh' ? '下载弹窗中的 macOS、Windows 和 Android 选项' : 'macOS, Windows, and Android options in the download dialog'} />
+                  </div>
+                </details>
+              </div>
+              <div>
+                <h3>{locale === 'zh' ? '查看和使用赛事额度' : 'View and use event credits'}</h3>
+                <p>{locale === 'zh'
+                  ? '额度发放后，请登录 MoonBit365 客户端查看。使用前请阅读赛事 Token 条款。MoonBit365 会保留相关使用记录，以核查额度是否按赛事规则使用。'
+                  : 'Once your credits are issued, sign in to the MoonBit365 app to view them. Read the event token terms before using your credits. MoonBit365 keeps relevant usage records to check compliance with event rules.'}</p>
+                <details className="token-usage-guide">
+                  <summary className="button secondary">{locale === 'zh' ? '查看额度使用方法' : 'How to use event credits'}</summary>
+                  <p>{locale === 'zh'
+                    ? <>在 MoonBit365 客户端的「设置 → 引擎 → API 端点」中选择 <strong>MoonBit 365</strong>，即可使用赛事额度。</>
+                    : <>Once your credits are issued, choose <strong>MoonBit 365</strong> under Settings → Engine → API endpoint in the MoonBit365 desktop app to use your event credits.</>}</p>
+                  <a href={withBasePath('/moonbit365-api-settings.webp')} target="_blank" rel="noreferrer">
+                    <img src={withBasePath('/moonbit365-api-settings.webp')} width="1600" height="1173" loading="lazy" alt={locale === 'zh' ? '设置截图：在 API 端点下拉菜单中选择 MoonBit 365（点击查看大图）' : 'Settings screenshot: select MoonBit 365 in the API endpoint menu (open full size)'} />
+                  </a>
+                </details>
+                <div className="hero-token-policy-links">
+                  <a href="#moonbit365-usage" onClick={openTokenTerms}>{locale === 'zh' ? '查看赛事 Token 条款' : 'Read the event token terms'}</a>
+                </div>
+              </div>
+            </div>
+          </section>
         </div>
       </section>
 

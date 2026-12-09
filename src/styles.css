@@ -969,14 +969,9 @@ section {
   align-items: center;
   justify-content: space-between;
   gap: 18px;
-  margin-top: 22px;
-  padding: 16px 18px;
-  border: 1px solid color-mix(in srgb, var(--primary) 18%, var(--border));
-  border-radius: 22px;
-  background:
-    radial-gradient(circle at 100% 0%, color-mix(in srgb, var(--primary-strong) 12%, transparent), transparent 28%),
-    color-mix(in srgb, var(--panel-strong) 86%, transparent);
-  box-shadow: 0 14px 32px rgba(12, 22, 55, 0.08);
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
 }
 
 .hero-cta-copy {
@@ -1402,42 +1397,12 @@ section {
   line-height: 1.6;
 }
 
-.hero-award-highlight {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+.hero-monthly-support {
   margin-top: 18px;
   padding: 22px 26px;
   border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--border));
   border-radius: var(--radius-xl);
   background: linear-gradient(115deg, var(--primary-soft), var(--panel));
-}
-
-.hero-award-highlight span,
-.hero-award-highlight strong {
-  display: block;
-}
-
-.hero-award-highlight span {
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-.hero-award-highlight strong {
-  margin-top: 5px;
-  color: var(--primary);
-  font-size: clamp(23px, 2.4vw, 34px);
-  line-height: 1.35;
-}
-
-.hero-award-highlight > svg { flex-shrink: 0; color: var(--primary); }
-
-.hero-monthly-support {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(260px, 34%);
-  align-items: start;
-  gap: 20px 26px;
 }
 
 .hero-monthly-heading {
@@ -1448,8 +1413,9 @@ section {
 }
 
 .hero-monthly-heading strong {
-  margin-top: 0;
+  color: var(--primary);
   font-size: clamp(22px, 2vw, 30px);
+  line-height: 1.35;
 }
 
 .hero-monthly-heading .hero-monthly-increase {
@@ -1470,20 +1436,59 @@ section {
 }
 
 .hero-monthly-support li span {
+  display: block;
   margin-top: 3px;
-  color: inherit;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
 .hero-token-claim {
-  align-self: stretch;
-  padding-inline-start: 20px;
-  border-inline-start: 1px solid var(--border);
+  margin-top: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  background: var(--panel);
 }
 
-.hero-token-claim .button {
-  width: 100%;
-  text-align: center;
+.token-registration-notice {
+  padding: 18px clamp(16px, 3vw, 26px);
+  border-block-end: 1px solid var(--border);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+  background: var(--primary-soft);
+}
+
+.token-registration-notice h2 {
+  margin: 0;
+  color: var(--primary);
+  font-size: clamp(20px, 2.4vw, 28px);
+}
+
+.token-registration-notice .button {
+  margin-top: 12px;
+  max-width: 100%;
   white-space: normal;
+}
+
+.token-client-guides {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 20px 32px;
+  padding: 18px clamp(16px, 3vw, 26px);
+}
+
+.token-client-guides h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.token-client-guides ol {
+  margin: 8px 0 0;
+  padding-inline-start: 1.35em;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.token-client-guides li + li {
+  margin-top: 4px;
 }
 
 .token-usage-guide {
@@ -1551,37 +1556,10 @@ section {
   margin-top: 0;
 }
 
-.hero-token-claim p strong {
-  display: inline;
-  margin: 0;
-  color: inherit;
-  font-size: inherit;
-  line-height: inherit;
-}
-
-.hero-token-claim p .token-claim-account {
-  color: #a51c30;
-}
-
-.challenge-site[data-theme='dark'] .hero-token-claim .token-claim-account {
-  color: #ff9ea9;
-}
-
 .hero-token-claim p {
   margin: 8px 0 0;
   font-size: 14px;
-  line-height: 1.5;
-}
-
-@media (max-width: 850px) {
-  .hero-monthly-support { grid-template-columns: minmax(0, 1fr); }
-  .hero-token-claim {
-    padding-inline-start: 0;
-    padding-top: 14px;
-    border-inline-start: 0;
-    border-top: 1px solid var(--border);
-  }
-  .hero-token-claim .button { width: auto; max-width: 100%; }
+  line-height: 1.6;
 }
 
 .monthly-claim-link {
@@ -1718,8 +1696,7 @@ section {
 .award-cycle-note { margin: 18px 0 0; color: var(--text-soft); font-size: 11px; line-height: 1.7; }
 
 @media (max-width: 760px) {
-  .hero-award-highlight { padding: 18px; }
-  .hero-award-highlight span { font-size: 12px; }
+  .hero-monthly-support { padding: 18px; }
   .award-cycles { padding: 18px; }
   .award-cycles-heading { flex-wrap: wrap; }
   .award-cycles h3 { font-size: 17px; }
@@ -2753,7 +2730,6 @@ footer {
   .hero-cta-row {
     align-items: stretch;
     flex-direction: column;
-    padding: 16px;
   }
 
   .hero-cta-actions {
