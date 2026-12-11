@@ -8,6 +8,7 @@ import {
   Moon,
   Network,
   PackageOpen,
+  PlayCircle,
   Sun,
   Trophy,
   Wrench,
@@ -17,6 +18,7 @@ import { useEffect, useRef, useState } from 'react';
 type Locale = 'zh' | 'en';
 type Theme = 'light' | 'dark';
 
+const qaVideoUrl = 'https://weixin.qq.com/sph/AJRWo6Fwc';
 const charterUrl = 'https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd';
 declare global {
   interface Window {
@@ -50,6 +52,7 @@ const copy = {
     primaryAction: '查看参赛方式',
     secondaryAction: '查看赛事章程',
     secondaryActionNote: '以网址最新内容为准',
+    qaVideoAction: '观看赛事答疑视频',
     periodLabel: '本期赛程',
     currentRound: '当前赛季：十二月赛',
     period: '12 月赛季',
@@ -325,6 +328,7 @@ const copy = {
     primaryAction: 'How to participate',
     secondaryAction: 'Event charter',
     secondaryActionNote: 'See the website for the latest information',
+    qaVideoAction: 'Watch the event Q&A',
     periodLabel: 'December round',
     currentRound: 'Current season: December',
     period: 'December',
@@ -757,6 +761,10 @@ export default function Home() {
                   </a>
                   <small className="charter-action-note">{t.secondaryActionNote}</small>
                 </div>
+                <a className="button secondary" href={qaVideoUrl} target="_blank" rel="noreferrer">
+                  <PlayCircle aria-hidden="true" />
+                  <span>{t.qaVideoAction}</span>
+                </a>
               </div>
             </div>
           </div>
