@@ -3091,3 +3091,6 @@ footer {
 
 .charter-action { display: grid; gap: 4px; text-align: center; }
 .charter-action-note { color: inherit; font-size: 12px; line-height: 1.4; }
+
+.hero-current-round:hover { background: rgba(111,65,177,.75); }
+.footer-inner { flex-wrap: wrap; }

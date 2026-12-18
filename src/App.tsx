@@ -19,7 +19,7 @@ type Locale = 'zh' | 'en';
 type Theme = 'light' | 'dark';
 
 const qaVideoUrl = 'https://weixin.qq.com/sph/AJRWo6Fwc';
-const charterUrl = 'https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd';
+export const charterUrl = 'https://bxup9uklfcb.feishu.cn/wiki/Dx4Bwd6D1i3GfHkajQCcF7SznEd';
 declare global {
   interface Window {
     gtag?: (command: 'event', eventName: string, parameters: { send_to: string }) => void;
@@ -27,7 +27,7 @@ declare global {
 }
 
 const tokenClaimUrl = "https://seekmoon.moonbitlang.com/cloud";
-const registrationUrl =
+export const registrationUrl =
   'https://bxup9uklfcb.feishu.cn/share/base/form/shrcnWUMlgpbwHaXgzV7HmNhNhg';
 
 const withBasePath = (path: string) =>
@@ -298,6 +298,8 @@ const copy = {
       title: '常见问题',
       items: [
         ['谁可以参加？', '赛事面向所有对 MoonBit、AI 编程、开源生态和基础软件感兴趣的开发者，不限学生或社会人士。'],
+        ['线上黑客松可以个人报名吗？', '可以。每月一期，个人可独立参赛，也可以最多 3 人组队。团队由队长确认人数及队员的 GitHub ID，奖金由队员均分。'],
+        ['十二月赛的 Token 和现金支持怎么获得？', '初审通过后的第二天发放价值 300 元的 MoonBit365 Token。完成项目并通过当期验收后，再发放 500 元现金。'],
         ['可以使用 AI 写代码吗？', '可以。AI 可参与代码生成、接口设计、测试和文档，但参赛者必须能够解释技术选择并对最终质量负责。'],
         ['可以提交已有项目吗？', '可以，也可维护非本人创建的旧有项目（如 MoonBit 官方项目）。验收只计算本期新增的实质工作；重复、拆分或简单修改不符合要求。'],
         ['项目必须做得很大吗？', '不必。比起堆叠功能，我们更看重清晰边界、可靠测试、完整文档和真实可用性。'],
@@ -650,7 +652,7 @@ export default function Home() {
 
   const t = copy[locale];
   const tokenClaimLabel = locale === 'zh' ? '前往 MoonBit365 领取 Token' : 'Claim tokens on MoonBit365';
-  const isPreview = new URLSearchParams(window.location.search).get('preview') === '1';
+  const isPreview = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('preview') === '1';
   const directionIcons = [CodeXml, Network, PackageOpen, Wrench];
 
   return (
@@ -711,10 +713,10 @@ export default function Home() {
                 <span className="hero-wordmark">MoonBit</span>
                 <strong>{t.heroTitle}</strong>
               </h1>
-              <div className="hero-current-round">
+              <a className="hero-current-round" href={withBasePath('/events/2026-12/')}>
                 <CalendarDays aria-hidden="true" />
-                <span>{t.currentRound}</span>
-              </div>
+                <span>{t.currentRound}</span><ArrowUpRight aria-hidden="true" />
+              </a>
               <p className="hero-tagline">
                 {t.titleTop}
                 <strong>{t.titleBottom}</strong>
@@ -1313,6 +1315,7 @@ export default function Home() {
             <strong>{t.footer}</strong>
             <p>{isPreview ? (locale === 'zh' ? '预览版 · 赛事信息以正式官网为准' : 'Preview · Please refer to the official event website') : t.footerNote}</p>
           </div>
+          <a href={withBasePath('/events/')}>{locale === 'zh' ? 'MoonBit 活动日历' : 'MoonBit events'} <ArrowUpRight aria-hidden="true" /></a>
           <a href="#top">
             TOP
             <ArrowUpRight aria-hidden="true" />
