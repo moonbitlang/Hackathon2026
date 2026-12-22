@@ -1289,8 +1289,8 @@ export default function Home() {
                 ? '请勿将赛事额度用于无关项目、日常工作或商业交付，也不得出售、转让或共享赛事额度，不得通过多个账号重复领取或规避使用限制。如发现滥用，赛事主办方有权暂停或终止相应赛事使用权限。'
                 : 'Do not use event credits for unrelated projects, routine work, or commercial delivery. Do not sell, transfer, or share credits, claim them repeatedly through multiple accounts, or bypass usage limits. The organizer may suspend or revoke event access for misuse.'}</p>
               <p>{locale === 'zh'
-                ? '赛事额度将在初审通过后的第二天发放。请使用报名时填写的 GitHub 账号领取。若对某项用途是否符合规则有疑问，或对权限处理结果有异议，可通过赛事官方交流渠道联系主办方，并提供报名账号、参赛项目名称及相关情况。'
-                : 'Event credits are issued the day after your application passes initial review. Use the GitHub account listed on your registration to claim them. If you are unsure whether a use is permitted or want to dispute an access decision, contact the organizer through the official event channels with your registration account, project name, and relevant details.'}</p>
+                ? '赛事额度将在初审通过后的第二天发放，请在发放之日起 3 个月内使用。请使用报名时填写的 GitHub 账号领取。若对某项用途是否符合规则有疑问，或对权限处理结果有异议，可通过赛事官方交流渠道联系主办方，并提供报名账号、参赛项目名称及相关情况。'
+                : 'Event credits are issued the day after your application passes initial review and must be used within 3 months of issuance. Use the GitHub account listed on your registration to claim them. If you are unsure whether a use is permitted or want to dispute an access decision, contact the organizer through the official event channels with your registration account, project name, and relevant details.'}</p>
               <h3 id="moonbit365-privacy" tabIndex={-1}>{locale === 'zh' ? '隐私与使用记录' : 'Privacy and usage records'}</h3>
               <h4>{locale === 'zh' ? '赛事额度的使用记录' : 'Event credit usage records'}</h4>
               <p>{locale === 'zh'
