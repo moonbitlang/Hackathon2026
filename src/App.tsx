@@ -80,7 +80,7 @@ const copy = {
           '赛事群',
           '扫码或点击加入',
           '/wechat-event-group-qr.png',
-          'https://work.weixin.qq.com/gm/5b6b92c8677d0555f3fb6a3f1a081399',
+          'https://work.weixin.qq.com/gm/7fd09c81373f3fec72b0f11dc701cea4',
         ],
         [
           '赛事小助手',
@@ -358,7 +358,7 @@ const copy = {
           'Event group',
           'Scan or tap to join',
           '/wechat-event-group-qr.png',
-          'https://work.weixin.qq.com/gm/5b6b92c8677d0555f3fb6a3f1a081399',
+          'https://work.weixin.qq.com/gm/7fd09c81373f3fec72b0f11dc701cea4',
         ],
         [
           'Event assistant',
